@@ -1,0 +1,5 @@
+{
+  "name": "DocuDiff Pro",
+  "description": "A refined, pure frontend tool to compare, merge, and analyze differences between DOCX, PDF, and text documents with synchronized scrolling and AI summarization.",
+  "requestFramePermissions": []
+}
